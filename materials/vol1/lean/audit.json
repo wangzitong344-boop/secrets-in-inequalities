@@ -1,0 +1,5095 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "files": {
+    "BookA.lean": {
+      "sha256": "178f926e6ab960f53c2fb8eda96e48c8bbd057e3f7da190e56c927c054339acd",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookA.nesbitt3",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.nesbitt4",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.nesbitt4_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.nesbitt4_witness",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex01",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex02",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex03_two_cycles",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex03",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex04",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex05_substitution",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex05",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex07",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex09",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex10_add",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex10",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex11",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex12_counterexample",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex12",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex13",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex14",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex15_strong",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex15",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex16_upper",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex16_sharp",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex03_rpow",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex07_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex16",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookA.ex02_unscaled",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookA.nesbitt3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.nesbitt4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.nesbitt4_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.nesbitt4_witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex01' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex02' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex03_two_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex03' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex04' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex05_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex05' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex07' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex09' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex10_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex10' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex11' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex12_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex12' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex13' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex14' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex15_strong' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex15' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex16_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex16_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex03_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex07_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex16' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookA.ex02_unscaled' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookB.lean": {
+      "sha256": "d8cee7a36581ab04d2376bd6124e09658f47ba00ead630c4da87fa150de1b607",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookB.ex121",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex121_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex122",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex123_negative",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex123",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex123_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex124",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex125",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex126",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex126_note1",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex126_note2",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex127",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex128_wrong_sign",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex128_direction",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex128",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex129",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.cor2_proportional_counterexample",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex211_counterexample",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex211",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex212",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex213_counterexample",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex213_substitution",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex213_denominator",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex213",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex214",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex214_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex215",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex216",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex217",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex218",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex219",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex124_note1",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex124_note2",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookB.ex211_equality",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookB.ex121' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex121_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex122' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex123_negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex123' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex123_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex124' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex125' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex126' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex126_note1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex126_note2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex127' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex128_wrong_sign' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex128_direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex128' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex129' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.cor2_proportional_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex211_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex211' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex212' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex213_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex213_substitution' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex213_denominator' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex213' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex214' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex214_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex215' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex216' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex217' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex218' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex219' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex124_note1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex124_note2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookB.ex211_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookC.lean": {
+      "sha256": "fb8b4a30c60631864a5775d3bbe27b78ffe41d52947d284576f8e709b058c601",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookC.ex2110",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2111_cauchy",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2111_upper",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2111",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2112_fraction",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2112",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_linear",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_factor",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_real",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_first",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_negative_k",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2115_factor",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2116_factor",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex221",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex221_amgm",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex221_counter",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex222_first",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex222_second",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex223",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2210_boundary",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2210_factor",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2210_schur",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2210",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex219",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2115",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex222_counter",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex224",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex225",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex226",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex227",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex228",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex229",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_eq_real",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.ex2113_eq_first",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookC.holder_three",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookC.ex2110' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2111_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2111_upper' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2111' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2112_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2112' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_linear' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_negative_k' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2115_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2116_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex221' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex221_amgm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex221_counter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex222_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex222_second' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex223' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2210_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2210_factor' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2210_schur' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2210' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex219' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2115' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex222_counter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex224' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex225' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex226' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex227' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex228' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex229' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_eq_real' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.ex2113_eq_first' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookC.holder_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookD.lean": {
+      "sha256": "b5596f4fd1c18cbf09f6132d7ce1db7d7ee9d1cb5ef98de79f4f650fce86869d",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookD.original_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.denominator_only_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.pair_bound",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.pair_sum",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.tan_bound",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.bound_B",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.ratio_bound",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.corrected",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookD.extra_equality",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookD.original_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.denominator_only_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.pair_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.pair_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.tan_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.bound_B' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.ratio_bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.corrected' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookD.extra_equality' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookE.lean": {
+      "sha256": "a3d229ea49e46e231a38f1dccb579156c177861f3a86a9535f338aa4d7e9759a",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookE.weighted",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.amgm",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.lagrange",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.cs",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.cs_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.holder",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.jensen",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.equal_jensen",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookE.jensen_example_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookE.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.amgm' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.lagrange' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.cs' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.cs_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.holder' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.jensen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.equal_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookE.jensen_example_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookF.lean": {
+      "sha256": "8f1759a446465db6d3a2962558686a7ecb137456a56db2e63e5b44b691c65312",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookF.ex08",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookF.ex06",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookF.ex08' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookF.ex06' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookG.lean": {
+      "sha256": "62129438e35003b063c9f65d906dca5216146ab3e2cf9ce8ed96c656296fb141",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookG.schwarz",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookG.plane_triangle",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookG.square_sum",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookG.ex16",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookG.product_one_add",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookG.schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookG.plane_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookG.square_sum' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookG.ex16' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookG.product_one_add' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookH.lean": {
+      "sha256": "d0d33c95bae22578160ab43e34977f65c6d0c77a33600c0bebf2b1efaa423202",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookH.direction",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookH.binary_counter",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookH.strict_product",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookH.means_change",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookH.zero_case",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookH.direction' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookH.binary_counter' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookH.strict_product' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookH.means_change' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookH.zero_case' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookI.lean": {
+      "sha256": "0cbc4229ae6a0a12b4bc641f73984308e28f4fbf5e95fed9bb968a26bcce477d",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookI.ex15_conjecture",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookI.ex15_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "BookJ.lean": {
+      "sha256": "6adb6604852a787da78855f802921c7be9ff4e9b441503391e692fbf3e585d71",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "BookJ.midpoint_jensen",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookJ.geom_mean",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookJ.weighted_from_two",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "BookJ.harmonic",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'BookJ.midpoint_jensen' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookJ.geom_mean' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookJ.weighted_from_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'BookJ.harmonic' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Extra76.lean": {
+      "sha256": "54ad5bf5dcce072ffd9e363a42b4f068befc2da254a088189a598682a25e89b1",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Extra76.general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Extra76.general' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Extra77.lean": {
+      "sha256": "c797d155d6f7e0835d9af42c8308ce5ef933ccfef38448c706542d832d790900",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Extra77.nonneg776",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q776",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.nonneg775",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q775",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.nonneg771",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q771",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.nonneg772",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q772",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.nonneg773",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q773",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.nonneg774",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q774",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.nonneg77",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q77",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra77.q77all",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Extra77.nonneg776' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q776' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.nonneg775' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q775' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.nonneg771' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q771' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.nonneg772' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q772' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.nonneg773' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q773' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.nonneg774' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q774' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.nonneg77' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q77' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra77.q77all' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Extra80.lean": {
+      "sha256": "103e85c8e4ff6908dd896cd87e467c9abab5893a068f1b572376e57c1ee14920",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Extra80.note80",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Extra80.note80' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Extra81.lean": {
+      "sha256": "445a6af67614a6dffc8e65eb9597db1fd5e5cd27a09b768109992b4e8a3523a3",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Extra81.param",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra81.bound",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Extra81.param' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra81.bound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Extra9.lean": {
+      "sha256": "c6eb760b2f518f4bc18b6e0791c8013bb3191439513584be839b9b50eb90cd72",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Extra9.nonneg91",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.q91",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.note91",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.nonneg94",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.note94",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.nonneg95",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.q95",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra9.note95",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Extra9.nonneg91' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.q91' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.note91' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.nonneg94' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.note94' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.nonneg95' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.q95' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra9.note95' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Extra90.lean": {
+      "sha256": "943e22be19bbd0e77f4241afe1d614f45f4b79f98be28c83ae03299fcdbf886a",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Extra90.general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Extra90.special",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Extra90.general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Extra90.special' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA.lean": {
+      "sha256": "2b430088c809795d750c50aadefe3a2f0ed106d75ec2bc56b516041fee06f98a",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.nonneg671",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q67_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg681",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q68_note1",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg682",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q68_note2",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex516_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.nonneg671' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q67_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg681' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q68_note1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg682' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q68_note2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex516_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA8.lean": {
+      "sha256": "050d07493f770cd4caf57302c6cf04401d5d16fb0f506ea53dc3efce341ea798",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.schur10",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.schur11_nonpos",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.schur11_even",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex831_counterexample",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.schur10' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.schur11_nonpos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.schur11_even' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex831_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA83.lean": {
+      "sha256": "7f2eac6c0e240d0d56472009e9103f838c65caf516e824bbd60fc043592eaca8",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.Note83.false_three",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note83.general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "ExtraA83.lean:17:57: warning: unused variable `hu`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nExtraA83.lean:144:43: warning: 'ring_nf' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nExtraA83.lean:202:55: warning: unused variable `hl`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'VolOneA.Note83.false_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note83.general' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA89.lean": {
+      "sha256": "39b4ff54595e359401c3e2d440a78185f1ea73ff1c92b3fc8ecb49a603b6f44b",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.elementary_symmetric",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.elementary_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA9.lean": {
+      "sha256": "854439167098e5458f5755a961d958e06da1fb92c17c67197162da8db08c8bde",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p110_counterexamples",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg1101",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p1101_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg1103",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p1103_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg1104",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p1104_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg139",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p139_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg145",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p145_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg149",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p149_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg155",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p155_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.p110_counterexamples' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg1101' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p1101_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg1103' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p1103_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg1104' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p1104_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg139' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p139_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg145' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p145_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg149' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p149_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg155' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p155_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA91.lean": {
+      "sha256": "37da15b548563bb7f3a9fb4c4e0a6e4c6df7de67f611c674f31233691fc12464",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p144_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p146_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.p144_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p146_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA92.lean": {
+      "sha256": "318d4d54eb2b3daeadc5d63faa727e0bba3a35975145e3c489f25902ef4d9f97",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p1102_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p127_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p133_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p122_2_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "ExtraA92.lean:25:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'VolOneA.p1102_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p127_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p133_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p122_2_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA93.lean": {
+      "sha256": "82bd59318cb6f272e65b8ef5310e119e04a5adf19c9269230b35227cfbc67f5b",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p137_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.p137_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA94.lean": {
+      "sha256": "251b3c3984ceaa3698991b49aa884a785ea3f46682ba6f39203d7b57cdf99660",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p128_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.p128_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA95.lean": {
+      "sha256": "be57f03d73958f479bb510695251809aca2b19daf0d4ee6d626de7b44cda45d3",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p125_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p125_nine",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.p125_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p125_nine' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA96.lean": {
+      "sha256": "2c30c090e48afbc0fa336d003540f3ed1e160d2c2299d05b57cec3fa58652422",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.p119_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.p119_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA97.lean": {
+      "sha256": "dfab218e85b88dff8e723ea93347f59aff88f742177ff493abf8c9507bbf6c73",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.Note118.tang",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note118.small",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note118.large",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note118.reduce",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note118.attain",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.Note118.tang' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note118.small' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note118.large' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note118.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note118.attain' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA98.lean": {
+      "sha256": "2b7617109e5846f1c6ba6ffc636743cdcfc4d514c20540756fe485b624b8bf4c",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.Note159.core",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note159.pair",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note159.quart",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note159.order",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p159_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "ExtraA98.lean:117:56: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'VolOneA.Note159.core' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note159.pair' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note159.quart' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note159.order' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p159_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraA99.lean": {
+      "sha256": "10f1d57dfcd6630a0e7dde18f8d42659bf789df2048a9f856c6f53b269d2f5cb",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.Note122.basic",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note122.s0",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note122.s1",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note122.s2",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note122.easy",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.Note122.neg",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.p122_1_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.Note122.basic' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note122.s0' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note122.s1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note122.s2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note122.easy' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.Note122.neg' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.p122_1_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraB12.lean": {
+      "sha256": "8c91b7bbeb550b50d4f8ca78397fcc92d6f8198f11708686b0d7dd432b6ae52a",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "ExtraB12.ex215_general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "ExtraB12.ex15_step",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "ExtraB12.holder_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'ExtraB12.ex215_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ExtraB12.ex15_step' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ExtraB12.holder_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraExpansion.lean": {
+      "sha256": "250e80f669a8980596418be2a7f36b17b73046e79d0e10ae8c94b5fd88a2bf05",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Expansion.rearrangement",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Expansion.p194",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Expansion.rearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Expansion.p194' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraNewton.lean": {
+      "sha256": "520f73f4842d10fb328de4d206cfed647a0e125ee12fc905dfdcce49cb7a7f15",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Means.root611",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Means.newton",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Means.maclaurin_pow",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Means.maclaurin",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Checks.p14",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Checks.p101",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Checks.p199",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Means.root611' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Means.newton' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Means.maclaurin_pow' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Means.maclaurin' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Checks.p14' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Checks.p101' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Checks.p199' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraPower.lean": {
+      "sha256": "938630dd5b647fe72d1fe0f1af169b02d5132a724384997d5ccc25237ce5c303",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "ExtraPower.q84",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "ExtraPower.optimal84",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "ExtraPower.root_unique",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'ExtraPower.q84' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ExtraPower.optimal84' depends on axioms: [propext, Classical.choice, Quot.sound]\n'ExtraPower.root_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "ExtraTheory.lean": {
+      "sha256": "072c8c9c083e79cebc501b70203287d686b5204eab78088b57973e60b84338c0",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Additional.second_derivative",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Additional.rearrangement",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Additional.second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Additional.rearrangement' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Last94.lean": {
+      "sha256": "2b9abf7c1abc19840463d29de0048a6b7cbb82bb90b0a7c4f71272c8b45e4478",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Last.nonneg94",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Last.q94",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Last.nonneg94' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Last.q94' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Last95.lean": {
+      "sha256": "8b2a7a68eddbe48746380b54aba46d6bc679309b68303d49c5e629e0383362b5",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Last.nonneg95",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Last.q95",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Last.nonneg95' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Last.q95' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Last96.lean": {
+      "sha256": "e5cc7629fd136f109cb0fcc1719157a4ae31f2e145aed830b6486666286d3088",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Last.q96",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Last.q96' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Last97.lean": {
+      "sha256": "8aafb2f78757b932c2d288cd6ffabd8846c24712aa52ab0b3d5014b42a47e0f5",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Last.nonneg97",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Last.q97",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Last.nonneg97' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Last.q97' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Last98.lean": {
+      "sha256": "68e7ac53b1fb3e19d9f1161db1d0612cce018c0571e11bf179d2b4a7e318da76",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Last.nonneg98",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Last.q98",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Last.nonneg98' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Last.q98' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA.lean": {
+      "sha256": "66622187bef55076d53a7990e8e3bc154291f18a1154fd3a9542b9b514158548",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.ex311",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex312",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex313",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex314",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex315",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex316",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex321",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex322",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex325",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex323",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex324",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex328",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex327",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "PartA.lean:112:29: warning: unused variable `ha`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nPartA.lean:112:40: warning: unused variable `hb`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nPartA.lean:112:51: warning: unused variable `hc`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nPartA.lean:112:62: warning: unused variable `hd`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nPartA.lean:198:27: warning: unused variable `ha`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nPartA.lean:198:38: warning: unused variable `hb`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\nPartA.lean:198:49: warning: unused variable `hc`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'VolOneA.ex311' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex312' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex313' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex314' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex315' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex316' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex321' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex322' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex325' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex323' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex324' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex328' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex327' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA2.lean": {
+      "sha256": "107a83019f49f6d2fb16a260dd047eb9a00adeb84aa1fd3f3258492cb6be17df",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.cheby",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex329",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex326",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.cheby' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex329' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex326' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA4.lean": {
+      "sha256": "cb40825e5b987ce854b90eadad8c3fbe29758bb4dba14a5ad067a58732c54f45",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.ex411",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex412",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex413",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex416",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex414",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex415",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex417",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex418",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "PartA4.lean:242:67: warning: unused variable `hy`\nnote: this linter can be disabled with `set_option linter.unusedVariables false`\n'VolOneA.ex411' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex412' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex413' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex416' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex414' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex415' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex417' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex418' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA42.lean": {
+      "sha256": "1b19e6439329aa0f5af82733c0b068b417983756fb795b77f12372fdfe301c9f",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.ex421",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex422",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex423",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex423_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex424",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex424_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex425",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex425_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex426",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex426_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex427",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex428",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex429",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex429_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.ex421' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex422' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex423' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex423_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex424' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex424_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex425' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex425_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex426' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex426_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex427' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex428' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex429' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex429_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA5.lean": {
+      "sha256": "75e6ef9f5e7999b9d48c919edd9d7a205ec0a16eb924fd6c5b0f1fce62962b62",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.abel",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex511",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex512",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex513",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex514",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex515",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex516",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex517",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex521",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex526",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex527",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex522",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex523",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex524",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.ex525",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.abel' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex511' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex512' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex513' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex514' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex515' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex516' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex517' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex521' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex526' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex527' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex522' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex523' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex524' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.ex525' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA64.lean": {
+      "sha256": "f9b18100dace36a2862224e4fc9abf023a619ec0f8fcff11f9af60b2c8484fee",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.nonneg64",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q64",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg66",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q66",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg68",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q68",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg69",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q69",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "PartA64.lean:49:65: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nPartA64.lean:49:65: warning: 'rw [le_div_iff₀ (by positivity)]' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nPartA64.lean:88:65: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nPartA64.lean:88:65: warning: 'rw [le_div_iff₀ (by positivity)]' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nPartA64.lean:166:34: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nPartA64.lean:166:50: warning: this tactic is never executed\nnote: this linter can be disabled with `set_option linter.unreachableTactic false`\nPartA64.lean:166:34: warning: 'positivity' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nPartA64.lean:166:50: warning: 'positivity' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n'VolOneA.nonneg64' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q64' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg66' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q66' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg68' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q68' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg69' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q69' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA65.lean": {
+      "sha256": "28c3bc95cded6d41d26b134137d3e532f90b67cef9b3ce816b8581d6d16181d0",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.nonneg65",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q65",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.nonneg67",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q67",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.nonneg65' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q65' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.nonneg67' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q67' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA70.lean": {
+      "sha256": "5c6e404d4938445e96005595d31271e2c77e6208205ddd535673c5b95b52d08f",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.q70",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.q70' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA71.lean": {
+      "sha256": "c7deed9ddc304c83d805c4e1df63f489127179d74b57d4a170ab171cf1635a49",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.q71",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.q71' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA72.lean": {
+      "sha256": "5e677bef4189415c781ff5becf2fc2571d6530441b539243b33188c1c14cc629",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.q72",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.q72' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA73.lean": {
+      "sha256": "f7e86392007d2ac07fd831c8fc2b48f6046efa9d94d5c5008205fa7d07937f88",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.nonneg73",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q73",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "PartA73.lean:25:91: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\nPartA73.lean:26:91: warning: 'congr 1' tactic does nothing\nnote: this linter can be disabled with `set_option linter.unusedTactic false`\n'VolOneA.nonneg73' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q73' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA74.lean": {
+      "sha256": "1ed243e3be5aa23c355b44bd1670f150dc5b20e9948a5318822942a7256b4d59",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.q74",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q74_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.q74' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q74_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA75.lean": {
+      "sha256": "be659bbac36d6d801be890492574e51a08ca402bd95cccfab833adf0069131ab",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.q75",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q75_eq",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.q75' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q75_eq' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA76.lean": {
+      "sha256": "c96b755c7ef713ecd4fe9e85af12f3aae49335b42c6748202f03056341dc217d",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.q76",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "PartA76.lean:157:46: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\nnote: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`\n'VolOneA.q76' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartA99.lean": {
+      "sha256": "8a416ec79a64e4ec5488e5cb3bcc23d431e2374320eca143b26a3f7c3c96c8ef",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "VolOneA.P99.witness",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.q99",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "VolOneA.general99",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'VolOneA.P99.witness' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.q99' depends on axioms: [propext, Classical.choice, Quot.sound]\n'VolOneA.general99' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartB.lean": {
+      "sha256": "ce9f6c5369542002dcf2ec009aab6a9b285eed49a4d2c2c4063682c997fdbcb7",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartB.ex601",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex611",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex612",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex613",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex614",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex725",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex615",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex622",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex623",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex623_cube",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex621_general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex621",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex624",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex711",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex714",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex726",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex726_sharp",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex712_original_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex724_original_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex712_general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex713",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex722",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex721",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex723",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex724",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex611_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex612_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex726_roots",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex723_original_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex725_original_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex614_original_false",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex611_wrong_root",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB.ex611_unique",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartB.ex601' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex611' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex612' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex613' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex614' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex725' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex615' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex622' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex623' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex623_cube' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex621_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex621' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex624' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex711' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex714' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex726' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex726_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex712_original_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex724_original_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex712_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex713' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex722' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex721' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex723' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex724' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex611_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex612_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex726_roots' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex723_original_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex725_original_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex614_original_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex611_wrong_root' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB.ex611_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartB8.lean": {
+      "sha256": "d574ef12f82d862ba0ae326f1bc681500b66250dc566c0699f61ee2612c80e06",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartB8.ex721",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex811",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex821",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex827",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex828",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex832",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex813",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex814",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex824",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex833",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex834",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex835",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex838",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.nonneg823",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex823",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.nonneg826",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex826",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.nonneg841",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex841",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.nonneg842",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex842",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex812",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex815",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex816",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex822",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex825",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex843",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex844",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex846",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex845",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex847_general",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex847",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex831",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex831_four",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex831_large",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex836",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex837",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex839",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.schur11",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.no_fixed_k",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.sixth",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartB8.ex827_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartB8.ex721' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex811' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex821' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex827' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex828' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex832' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex813' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex814' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex824' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex833' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex834' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex835' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex838' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.nonneg823' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex823' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.nonneg826' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex826' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.nonneg841' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex841' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.nonneg842' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex842' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex812' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex815' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex816' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex822' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex825' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex843' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex844' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex846' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex845' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex847_general' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex847' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex831' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex831_four' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex831_large' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex836' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex837' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex839' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.schur11' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.no_fixed_k' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.sixth' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartB8.ex827_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartC.lean": {
+      "sha256": "6d1202a43204cd63d6d89c6149620b8b1281f7abe35a06e75399275d55cf9e09",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartC.q3",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q3print",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q12",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q13",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q24",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q25",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q28",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q29",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q6",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q16",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q26",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q27",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q31",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q4",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q8",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q22",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q7",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q30",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q37",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q21",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q33",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q36",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q41",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q11",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q17",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q14",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q15",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q23",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q18",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q10",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q9",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q5",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q20",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q35",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q39",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q40",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q32",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q38",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q34",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q19attained",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC.q19",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartC.q3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q3print' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q12' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q13' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q24' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q25' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q28' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q29' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q6' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q16' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q26' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q27' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q31' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q4' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q8' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q22' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q7' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q30' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q37' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q21' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q33' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q36' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q41' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q11' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q17' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q14' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q15' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q23' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q18' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q10' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q9' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q5' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q20' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q35' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q39' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q40' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q32' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q38' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q34' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q19attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC.q19' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartC2.lean": {
+      "sha256": "48f86a49fa61bd3663cd151e2b9a9621e31507c0beded864d218783a80553b4e",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartC2.q1",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q45",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q56",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q59",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q52",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q48",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q53",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q58",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q63",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q2",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q51",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q42a",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q42b",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q46",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q47",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q43",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q62",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q49",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q54",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q60",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q44",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q50",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q61",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q55",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartC2.q57",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartC2.q1' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q45' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q56' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q59' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q52' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q48' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q53' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q58' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q63' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q2' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q51' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q42a' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q42b' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q46' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q47' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q43' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q62' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q49' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q54' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q60' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q44' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q50' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q61' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q55' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartC2.q57' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartD.lean": {
+      "sha256": "f96c52ecb7c70a79c21353e77acaa992cb4c51dfe1c3c3059fb21b73fe0734dd",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartD.nonneg77",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q77",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg771",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q771",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg772",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q772",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg773",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q773",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg774",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q774",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg91",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q91",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg92",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q92",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg79",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q79",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q81",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q81_sharp",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q84",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q891",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q892",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q893",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q893_sharp",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.ex721",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q86",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q87",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q93",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.transfer90",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q85_two",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q85_counterexample",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q85_three",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.nonneg78",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q78",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD.q82",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "Try this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\nTry this: ring_nf\n'PartD.nonneg77' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q77' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg771' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q771' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg772' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q772' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg773' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q773' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg774' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q774' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg91' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q91' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg92' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q92' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg79' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q79' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q81' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q81_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q84' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q891' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q892' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q893' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q893_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.ex721' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q86' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q87' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q93' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.transfer90' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q85_two' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q85_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q85_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.nonneg78' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q78' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD.q82' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartD80.lean": {
+      "sha256": "e92dc3c23c6d2d9ee9c71e58ca96dc11cf35c0096cfa046b83c2d50625caaf69",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartD80.q80_lower",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD80.q80_attained",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartD80.q80_lower' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD80.q80_attained' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartD83.lean": {
+      "sha256": "eca943fd8db7bb0a006a44cdaf9c5fe059c8c698b37521664f211b45cd2f7025",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartD83.ex721",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD83.q83",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartD83.ex721' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD83.q83' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartD88.lean": {
+      "sha256": "b79abb78fbaace4b6516bbde69216c708054fb1c7047ad14d2573403d49a79fc",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartD88.q88",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartD88.q88' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "PartD90.lean": {
+      "sha256": "92b21f4a90eed370dea0f1964513c637c0d6446ed021929657e2ea9f19d59f8a",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "PartD90.q90_base",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD90.transferK",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD90.transfer90",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "PartD90.q90",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'PartD90.q90_base' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD90.transferK' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD90.transfer90' depends on axioms: [propext, Classical.choice, Quot.sound]\n'PartD90.q90' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    },
+    "Power85.lean": {
+      "sha256": "d1910e7c9f2dcf62bcc9a3062477fb485cd47036baca5334397a16e9959ba35f",
+      "exit_code": 0,
+      "checks": [
+        {
+          "declaration": "Power85.sharp",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.eqK",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.posK",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.positive",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.zero",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.negative",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.necessary",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.q85_3",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        },
+        {
+          "declaration": "Power85.p164_note",
+          "status": "passed",
+          "axioms": [
+            "Classical.choice",
+            "Quot.sound",
+            "propext"
+          ]
+        }
+      ],
+      "log": "'Power85.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.eqK' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.posK' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.positive' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.negative' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.q85_3' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Power85.p164_note' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  }
+}

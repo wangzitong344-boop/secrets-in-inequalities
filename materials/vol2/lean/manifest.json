@@ -1,0 +1,698 @@
+{
+  "V11.lean": [
+    "V1.ex112",
+    "V1.ex113",
+    "V1.ex114",
+    "V1.ex115",
+    "V1.ex116",
+    "V1.ex117auxbase",
+    "V1.ex118",
+    "V1.ex131",
+    "V1.ex132",
+    "V1.ex117"
+  ],
+  "V12.lean": [
+    "V1.ex135",
+    "V1.ex137",
+    "V1.ex137note",
+    "V1.ex1311",
+    "V1.ex141",
+    "V1.ex142",
+    "V1.ex144",
+    "V1.ex147hom",
+    "V1.ex147notebase",
+    "V1.ex1410"
+  ],
+  "V13.lean": [
+    "V1.q1_1",
+    "V1.q1_2",
+    "V1.q1_3",
+    "V1.q1_4",
+    "V1.q1_5",
+    "V1.q1_6",
+    "V1.q1_7",
+    "V1.q1_8base"
+  ],
+  "V14.lean": [
+    "V1.q1_10",
+    "V1.q1_12",
+    "V1.q1_13",
+    "V1.q1_14",
+    "V1.q1_15",
+    "V1.q1_16",
+    "V1.q1_17",
+    "V1.q1_18",
+    "V1.q1_19",
+    "V1.q1_22base",
+    "V1.q1_22"
+  ],
+  "V227.lean": [
+    "V227.pmv",
+    "V227.middle",
+    "V227.small",
+    "V227.big",
+    "V227.uniqueRoot",
+    "V227.ex227a",
+    "V227.ex227b"
+  ],
+  "V2A.lean": [
+    "V2A.ex211",
+    "V2A.ex212",
+    "V2A.ex216",
+    "V2A.ex217",
+    "V2A.ex221",
+    "V2A.ex222",
+    "V2A.ex228",
+    "V2A.ex252",
+    "V2A.exq1",
+    "V2A.exq3",
+    "V2A.exq16"
+  ],
+  "V2AA.lean": [
+    "V2AA.q19",
+    "V2AA.q19_best"
+  ],
+  "V2AB.lean": [
+    "V2AB.exq22",
+    "V2AB.q22"
+  ],
+  "V2AC.lean": [
+    "V2AC.exq20",
+    "V2AC.q20"
+  ],
+  "V2AD.lean": [
+    "V2AD.q26"
+  ],
+  "V2AE.lean": [
+    "V2AE.q30"
+  ],
+  "V2AF.lean": [
+    "V2AF.q18"
+  ],
+  "V2AG.lean": [
+    "V2AG.ex238"
+  ],
+  "V2AH.lean": [
+    "V2AH.q21"
+  ],
+  "V2AI.lean": [
+    "V2AI.q25"
+  ],
+  "V2AJ.lean": [
+    "V2AJ.q13"
+  ],
+  "V2AK.lean": [
+    "V2AK.ex2511"
+  ],
+  "V2AL.lean": [
+    "V2AL.q35"
+  ],
+  "V2AM.lean": [
+    "V2AM.ex259",
+    "V2AM.ex2510"
+  ],
+  "V2AO.lean": [
+    "V2AO.ex237"
+  ],
+  "V2AP.lean": [
+    "V2AP.ex2511_endpoints",
+    "V2AP.ex2511_monotone",
+    "V2AP.ex2511_root",
+    "V2AP.ex2511_polynomial",
+    "V2AP.ex2511_shift",
+    "V2AP.ex2511_g"
+  ],
+  "V2B.lean": [
+    "V2B.ex244",
+    "V2B.ex244_false",
+    "V2B.ex2513a",
+    "V2B.ex2513b",
+    "V2B.ex254b_false",
+    "V2B.ex255_false",
+    "V2B.q9_false"
+  ],
+  "V2C.lean": [
+    "V2C.ex225",
+    "V2C.ex231",
+    "V2C.ex257",
+    "V2C.ex233",
+    "V2C.ex258",
+    "V2C.q29",
+    "V2C.q33"
+  ],
+  "V2D.lean": [
+    "V2D.ex226"
+  ],
+  "V2E.lean": [
+    "V2E.ex224",
+    "V2E.ex242",
+    "V2E.ex243",
+    "V2E.ex253",
+    "V2E.exq10",
+    "V2E.exq14",
+    "V2E.exq15"
+  ],
+  "V2F.lean": [
+    "V2F.ex254b",
+    "V2F.ex255",
+    "V2F.ex254a",
+    "V2F.ex242note"
+  ],
+  "V2G.lean": [
+    "V2G.q32"
+  ],
+  "V2H.lean": [
+    "V2H.exq23",
+    "V2H.q6",
+    "V2H.q9",
+    "V2H.ex241"
+  ],
+  "V2I.lean": [
+    "V2I.auxq2",
+    "V2I.ex213",
+    "V2I.q2",
+    "V2I.ex215",
+    "V2I.q4",
+    "V2I.q5"
+  ],
+  "V2J.lean": [
+    "V2J.ex223",
+    "V2J.ex218"
+  ],
+  "V2K.lean": [
+    "V2K.ex245",
+    "V2K.ex251"
+  ],
+  "V2L.lean": [
+    "V2L.ex256",
+    "V2L.q1_eq"
+  ],
+  "V2M.lean": [
+    "V2M.ex228_full"
+  ],
+  "V2N.lean": [
+    "V2N.ex2512"
+  ],
+  "V2O.lean": [
+    "V2O.ex214"
+  ],
+  "V2P.lean": [
+    "V2P.q7",
+    "V2P.q24"
+  ],
+  "V2Q.lean": [
+    "V2Q.q27"
+  ],
+  "V2R.lean": [
+    "V2R.q34"
+  ],
+  "V2S.lean": [
+    "V2S.ex234",
+    "V2S.ex235"
+  ],
+  "V2T.lean": [
+    "V2T.q31new",
+    "V2T.q31"
+  ],
+  "V2U.lean": [
+    "V2U.q28"
+  ],
+  "V2V.lean": [
+    "V2V.q17"
+  ],
+  "V2W.lean": [
+    "V2W.exq11aa",
+    "V2W.exq11bb",
+    "V2W.q11a",
+    "V2W.q11b"
+  ],
+  "V2X.lean": [
+    "V2X.ex236p",
+    "V2X.ex236q",
+    "V2X.ex236"
+  ],
+  "V2Y.lean": [
+    "V2Y.exq8u",
+    "V2Y.exq8",
+    "V2Y.q8"
+  ],
+  "V2Z.lean": [
+    "V2Z.q12"
+  ],
+  "V34A.lean": [
+    "V34.ex311",
+    "V34.ex312",
+    "V34.ex314",
+    "V34.ex411",
+    "V34.ex313",
+    "V34.prac32",
+    "V34.ex431counter",
+    "V34.ex431four",
+    "V34.prac413counter"
+  ],
+  "V34B.lean": [
+    "V34.ex413",
+    "V34.ex316"
+  ],
+  "V34C.lean": [
+    "V34.ex339"
+  ],
+  "V34D.lean": [
+    "V34.ex315"
+  ],
+  "V34E.lean": [
+    "V34.ex336",
+    "V34.prac33"
+  ],
+  "V34F.lean": [
+    "V34.prac34",
+    "V34.prac35",
+    "V34.prac35eq"
+  ],
+  "V34G.lean": [
+    "V34.ex322",
+    "V34.ex435note3",
+    "V34.ex433counter"
+  ],
+  "V34H.lean": [
+    "V34.ex323"
+  ],
+  "V34I.lean": [
+    "V34.ex321",
+    "V34.ex331",
+    "V34.ex334"
+  ],
+  "V34J.lean": [
+    "V34.ex333",
+    "V34.ex332bound"
+  ],
+  "V34K.lean": [
+    "V34.ex412"
+  ],
+  "V34L.lean": [
+    "V34.ex335"
+  ],
+  "V34M.lean": [
+    "V34.prac36",
+    "V34.ex337"
+  ],
+  "V34N.lean": [
+    "V34.ex436"
+  ],
+  "V34O.lean": [
+    "V34.prac31counter",
+    "V34.prac31",
+    "V34.ex421equal",
+    "V34.ex439counter",
+    "V34.prac44counter"
+  ],
+  "V34P.lean": [
+    "V34.ex421strong",
+    "V34.ex421",
+    "V34.ex434"
+  ],
+  "V34Q.lean": [
+    "V34.ex422",
+    "V34.ex431"
+  ],
+  "V34R.lean": [
+    "V34.prac411counter",
+    "V34.prac411",
+    "V34.ex437"
+  ],
+  "V34S.lean": [
+    "V34.ex438"
+  ],
+  "V34T.lean": [
+    "V34.ex432"
+  ],
+  "V34U.lean": [
+    "V34.ex423",
+    "V34.prac47"
+  ],
+  "V34V.lean": [
+    "V34.ex435",
+    "V34.ex435note4",
+    "V34.ex435note20"
+  ],
+  "V34W.lean": [
+    "V34.prac42",
+    "V34.ex332sharp",
+    "V34.ex3310bound",
+    "V34.ex3310attain",
+    "V34.ex3310one"
+  ],
+  "V34X.lean": [
+    "V34.prac37"
+  ],
+  "V34Y.lean": [
+    "V34.prac44",
+    "V34.prac41"
+  ],
+  "V34Z.lean": [
+    "V34.ex433",
+    "V34.ex433optimal"
+  ],
+  "V34ZA.lean": [
+    "V34.prac43"
+  ],
+  "V34ZB.lean": [
+    "V34.ex439",
+    "V34.ex439optimal",
+    "V34.ex439note"
+  ],
+  "V34ZC.lean": [
+    "V34.prac414"
+  ],
+  "V413.lean": [
+    "V413.q413"
+  ],
+  "V45.lean": [
+    "V45.q45",
+    "V45.q45all",
+    "V45.ex239"
+  ],
+  "V46.lean": [
+    "Rev.q46"
+  ],
+  "V539.lean": [
+    "Rev.ex539"
+  ],
+  "V5Core.lean": [
+    "Rev.ex111",
+    "Rev.term9",
+    "Rev.ex511",
+    "Rev.ex516",
+    "Rev.ex516_attain",
+    "Rev.ex532",
+    "Rev.ex533",
+    "Rev.ex537",
+    "Rev.ex5310_aux",
+    "Rev.ex5310",
+    "Rev.vasile",
+    "Rev.ex5311",
+    "Rev.ex5312",
+    "Rev.ex5313",
+    "Rev.ex5314",
+    "Rev.ex544",
+    "Rev.ex549",
+    "Rev.ex795c",
+    "Rev.original204"
+  ],
+  "V5IMO.lean": [
+    "V5IMO.ex521"
+  ],
+  "V5More.lean": [
+    "Rev.ex5110",
+    "Rev.q19_original_false",
+    "Rev.ex525",
+    "Rev.ex526",
+    "Rev.ex538",
+    "Rev.ex524"
+  ],
+  "V7A1.lean": [
+    "V7APP1.ex761",
+    "V7APP1.ex771",
+    "V7APP1.ex772"
+  ],
+  "V7A10.lean": [
+    "V7APP10.ex746"
+  ],
+  "V7A11.lean": [
+    "V7APP11.ex731",
+    "V7APP11.ex732",
+    "V7APP11.ex732_best",
+    "V7APP11.ex734",
+    "V7APP11.ex734_best",
+    "V7APP11.ex732_pos",
+    "V7APP11.ex731_one"
+  ],
+  "V7A12.lean": [
+    "V7APP12.ex735_attain",
+    "V7APP12.ex735_bound"
+  ],
+  "V7A13.lean": [
+    "V7APP13.ex746_note"
+  ],
+  "V7A2.lean": [
+    "V7APP2.ex773",
+    "V7APP2.ex774",
+    "V7APP2.ex776"
+  ],
+  "V7A3.lean": [
+    "V7APP3.ex777_4",
+    "V7APP3.ex777_2",
+    "V7APP3.ex777"
+  ],
+  "V7A4.lean": [
+    "V7APP4.ex775"
+  ],
+  "V7A5.lean": [
+    "V7APP5.ex733",
+    "V7APP5.ex736"
+  ],
+  "V7A6.lean": [
+    "V7APP6.ex741",
+    "V7APP6.ex741_note",
+    "V7APP6.ex742",
+    "V7APP6.ex743",
+    "V7APP6.ex744"
+  ],
+  "V7A7.lean": [
+    "V7APP7.ex745"
+  ],
+  "V7A8.lean": [
+    "V7APP8.ex722_bound",
+    "V7APP8.ex722_attain"
+  ],
+  "V7A9.lean": [
+    "V7APP9.ex721_bound",
+    "V7APP9.ex721_attain"
+  ],
+  "V7ABase.lean": [
+    "V7A.prop721",
+    "V7A.prop722",
+    "V7A.prop722_counterexample",
+    "V7A.thm12_counterexample",
+    "V7A.ex741_original",
+    "V7A.ex762_1",
+    "V7A.ex762_2",
+    "V7A.ex762_3",
+    "V7A.schur190",
+    "V7A.schur192",
+    "V7A.ex731_n2",
+    "V7A.ex735_lemma",
+    "V7A.ex736_missing"
+  ],
+  "V7B1.lean": [
+    "V7B1.q3",
+    "V7B1.q12"
+  ],
+  "V7B2.lean": [
+    "V7B2.q6",
+    "V7B2.q7b"
+  ],
+  "V7B3.lean": [
+    "V7B3.q10"
+  ],
+  "V7B4.lean": [
+    "V7B4.q13"
+  ],
+  "V7B5.lean": [
+    "V7B5.ex786"
+  ],
+  "V7B6.lean": [
+    "V7B6.ex787"
+  ],
+  "V7B7.lean": [
+    "V7B7.ex788"
+  ],
+  "V7B8.lean": [
+    "V7B8.ex786_note_best"
+  ],
+  "VAppendix.lean": [
+    "VAppendix.ex847_general",
+    "VAppendix.ex847"
+  ],
+  "VAuto0.lean": [
+    "VAuto.ex512",
+    "VAuto.ex515hom",
+    "VAuto.ex517",
+    "VAuto.ex534",
+    "VAuto.ex535"
+  ],
+  "VAuto1.lean": [
+    "VAuto.ex536hom",
+    "VAuto.ex543hom",
+    "VAuto.ex778",
+    "VAuto.ex782",
+    "VAuto.ex783",
+    "VAuto.ex543"
+  ],
+  "VAuto2.lean": [
+    "VAuto.ex784",
+    "VAuto.ex786note",
+    "VAuto.ex789",
+    "VAuto.ex789note4",
+    "VAuto.ex7810base",
+    "VAuto.ex7810"
+  ],
+  "VAuto3.lean": [
+    "VAuto.ex7811",
+    "VAuto.ex792",
+    "VAuto.ex794",
+    "VAuto.ex795aSq",
+    "VAuto.ex795bSq"
+  ],
+  "VAuto4.lean": [
+    "VAuto.ex797a"
+  ],
+  "VBest.lean": [
+    "Rev.ex1310",
+    "Rev.ex1310best"
+  ],
+  "VCycle.lean": [
+    "Rev.ex5112"
+  ],
+  "VExtra0.lean": [
+    "Extra.ex143",
+    "Extra.ex145",
+    "Extra.ex146hom",
+    "Extra.ex149"
+  ],
+  "VExtra1.lean": [
+    "Extra.ex7914",
+    "Extra.ex7915",
+    "Extra.ex514hom"
+  ],
+  "VExtra2.lean": [
+    "Extra.ex133",
+    "Extra.ex134hom",
+    "Extra.ex138"
+  ],
+  "VFive.lean": [
+    "Rev.ex542",
+    "Rev.ex546"
+  ],
+  "VFour.lean": [
+    "Rev.ex1314",
+    "Rev.ex513"
+  ],
+  "VFourB.lean": [
+    "Rev.ex527",
+    "Rev.ex528",
+    "Rev.ex5315"
+  ],
+  "VLast1.lean": [
+    "VLast1.ex5410"
+  ],
+  "VLast10.lean": [
+    "VLast10.ex338"
+  ],
+  "VLast11.lean": [
+    "VLast11.ex324",
+    "VLast11.ex324_best"
+  ],
+  "VLast12.lean": [
+    "VLast12.prac48"
+  ],
+  "VLast13.lean": [
+    "VLast13.prac49"
+  ],
+  "VLast14.lean": [
+    "VLast14.prac410"
+  ],
+  "VLast15.lean": [
+    "VLast15.prac412"
+  ],
+  "VLast16.lean": [
+    "VLast16.ex229",
+    "VLast16.ex229_eq",
+    "VLast16.ex229_attain",
+    "VLast16.ex229_note"
+  ],
+  "VLast2.lean": [
+    "VLast2.ex545",
+    "VLast2.ex548"
+  ],
+  "VLast3.lean": [
+    "VLast3.ex5411"
+  ],
+  "VLast4.lean": [
+    "VLast4.ex547"
+  ],
+  "VLast5.lean": [
+    "VLast5.ex5412"
+  ],
+  "VLast6.lean": [
+    "VLast6.ex529"
+  ],
+  "VLast7.lean": [
+    "VLast7.ex523"
+  ],
+  "VLast8.lean": [
+    "VLast8.ex519"
+  ],
+  "VLast9.lean": [
+    "VLast9.ex148"
+  ],
+  "VLimits.lean": [
+    "Rev.ex1311best",
+    "Rev.q13best"
+  ],
+  "VMore.lean": [
+    "Rev.ex531",
+    "Rev.ex518",
+    "Rev.ex541"
+  ],
+  "VNote.lean": [
+    "VNote.ex789note5"
+  ],
+  "VOpt.lean": [
+    "Rev.q17",
+    "Rev.q17best"
+  ],
+  "VParam.lean": [
+    "VParam.ex1312",
+    "VParam.q1_21",
+    "VParam.q1_21orig"
+  ],
+  "VRoots.lean": [
+    "VRoots.ex136step",
+    "VRoots.ex139step",
+    "VRoots.exq11step",
+    "VRoots.ex136",
+    "VRoots.ex139",
+    "VRoots.q1_11"
+  ],
+  "VSos.lean": [
+    "Rev.ex121a",
+    "Rev.ex121b",
+    "Rev.ex122",
+    "Rev.ex123",
+    "Rev.ex124"
+  ],
+  "VSplit0.lean": [
+    "VSplit.ex782note",
+    "VSplit.ex785",
+    "VSplit.ex789note3"
+  ],
+  "VSplit1.lean": [
+    "VSplit.ex7812base",
+    "VSplit.ex798",
+    "VSplit.ex799",
+    "VSplit.ex7812"
+  ],
+  "VSplit2.lean": [
+    "VSplit.ex7911"
+  ],
+  "VSum.lean": [
+    "Rev.ex5111"
+  ],
+  "VTriple.lean": [
+    "Rev.ex1313"
+  ],
+  "VTwenty.lean": [
+    "Rev.q1_20"
+  ]
+}

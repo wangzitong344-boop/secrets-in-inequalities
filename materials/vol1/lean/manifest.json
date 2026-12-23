@@ -1,0 +1,647 @@
+{
+  "BookA.lean": [
+    "BookA.nesbitt3",
+    "BookA.nesbitt4",
+    "BookA.nesbitt4_eq",
+    "BookA.nesbitt4_witness",
+    "BookA.ex01",
+    "BookA.ex02",
+    "BookA.ex03_two_cycles",
+    "BookA.ex03",
+    "BookA.ex04",
+    "BookA.ex05_substitution",
+    "BookA.ex05",
+    "BookA.ex07",
+    "BookA.ex09",
+    "BookA.ex10_add",
+    "BookA.ex10",
+    "BookA.ex11",
+    "BookA.ex12_counterexample",
+    "BookA.ex12",
+    "BookA.ex13",
+    "BookA.ex14",
+    "BookA.ex15_strong",
+    "BookA.ex15",
+    "BookA.ex16_upper",
+    "BookA.ex16_sharp",
+    "BookA.ex03_rpow",
+    "BookA.ex07_note",
+    "BookA.ex16",
+    "BookA.ex02_unscaled"
+  ],
+  "BookB.lean": [
+    "BookB.ex121",
+    "BookB.ex121_note",
+    "BookB.ex122",
+    "BookB.ex123_negative",
+    "BookB.ex123",
+    "BookB.ex123_note",
+    "BookB.ex124",
+    "BookB.ex125",
+    "BookB.ex126",
+    "BookB.ex126_note1",
+    "BookB.ex126_note2",
+    "BookB.ex127",
+    "BookB.ex128_wrong_sign",
+    "BookB.ex128_direction",
+    "BookB.ex128",
+    "BookB.ex129",
+    "BookB.cor2_proportional_counterexample",
+    "BookB.ex211_counterexample",
+    "BookB.ex211",
+    "BookB.ex212",
+    "BookB.ex213_counterexample",
+    "BookB.ex213_substitution",
+    "BookB.ex213_denominator",
+    "BookB.ex213",
+    "BookB.ex214",
+    "BookB.ex214_note",
+    "BookB.ex215",
+    "BookB.ex216",
+    "BookB.ex217",
+    "BookB.ex218",
+    "BookB.ex219",
+    "BookB.ex124_note1",
+    "BookB.ex124_note2",
+    "BookB.ex211_equality"
+  ],
+  "BookC.lean": [
+    "BookC.ex2110",
+    "BookC.ex2111_cauchy",
+    "BookC.ex2111_upper",
+    "BookC.ex2111",
+    "BookC.ex2112_fraction",
+    "BookC.ex2112",
+    "BookC.ex2113_linear",
+    "BookC.ex2113_factor",
+    "BookC.ex2113_real",
+    "BookC.ex2113_first",
+    "BookC.ex2113_negative_k",
+    "BookC.ex2115_factor",
+    "BookC.ex2116_factor",
+    "BookC.ex221",
+    "BookC.ex221_amgm",
+    "BookC.ex221_counter",
+    "BookC.ex222_first",
+    "BookC.ex222_second",
+    "BookC.ex223",
+    "BookC.ex2210_boundary",
+    "BookC.ex2210_factor",
+    "BookC.ex2210_schur",
+    "BookC.ex2210",
+    "BookC.ex219",
+    "BookC.ex2115",
+    "BookC.ex222_counter",
+    "BookC.ex224",
+    "BookC.ex225",
+    "BookC.ex226",
+    "BookC.ex227",
+    "BookC.ex228",
+    "BookC.ex229",
+    "BookC.ex2113_eq_real",
+    "BookC.ex2113_eq_first",
+    "BookC.holder_three"
+  ],
+  "BookD.lean": [
+    "BookD.original_false",
+    "BookD.denominator_only_false",
+    "BookD.pair_bound",
+    "BookD.pair_sum",
+    "BookD.tan_bound",
+    "BookD.bound_B",
+    "BookD.ratio_bound",
+    "BookD.corrected",
+    "BookD.extra_equality"
+  ],
+  "BookE.lean": [
+    "BookE.weighted",
+    "BookE.amgm",
+    "BookE.lagrange",
+    "BookE.cs",
+    "BookE.cs_eq",
+    "BookE.holder",
+    "BookE.jensen",
+    "BookE.equal_jensen",
+    "BookE.jensen_example_false"
+  ],
+  "BookF.lean": [
+    "BookF.ex08",
+    "BookF.ex06"
+  ],
+  "BookG.lean": [
+    "BookG.schwarz",
+    "BookG.plane_triangle",
+    "BookG.square_sum",
+    "BookG.ex16",
+    "BookG.product_one_add"
+  ],
+  "BookH.lean": [
+    "BookH.direction",
+    "BookH.binary_counter",
+    "BookH.strict_product",
+    "BookH.means_change",
+    "BookH.zero_case"
+  ],
+  "BookI.lean": [
+    "BookI.ex15_conjecture"
+  ],
+  "BookJ.lean": [
+    "BookJ.midpoint_jensen",
+    "BookJ.geom_mean",
+    "BookJ.weighted_from_two",
+    "BookJ.harmonic"
+  ],
+  "Extra76.lean": [
+    "Extra76.general"
+  ],
+  "Extra77.lean": [
+    "Extra77.nonneg776",
+    "Extra77.q776",
+    "Extra77.nonneg775",
+    "Extra77.q775",
+    "Extra77.nonneg771",
+    "Extra77.q771",
+    "Extra77.nonneg772",
+    "Extra77.q772",
+    "Extra77.nonneg773",
+    "Extra77.q773",
+    "Extra77.nonneg774",
+    "Extra77.q774",
+    "Extra77.nonneg77",
+    "Extra77.q77",
+    "Extra77.q77all"
+  ],
+  "Extra80.lean": [
+    "Extra80.note80"
+  ],
+  "Extra81.lean": [
+    "Extra81.param",
+    "Extra81.bound"
+  ],
+  "Extra9.lean": [
+    "Extra9.nonneg91",
+    "Extra9.q91",
+    "Extra9.note91",
+    "Extra9.nonneg94",
+    "Extra9.note94",
+    "Extra9.nonneg95",
+    "Extra9.q95",
+    "Extra9.note95"
+  ],
+  "Extra90.lean": [
+    "Extra90.general",
+    "Extra90.special"
+  ],
+  "ExtraA.lean": [
+    "VolOneA.nonneg671",
+    "VolOneA.q67_note",
+    "VolOneA.nonneg681",
+    "VolOneA.q68_note1",
+    "VolOneA.nonneg682",
+    "VolOneA.q68_note2",
+    "VolOneA.ex516_note"
+  ],
+  "ExtraA8.lean": [
+    "VolOneA.schur10",
+    "VolOneA.schur11_nonpos",
+    "VolOneA.schur11_even",
+    "VolOneA.ex831_counterexample"
+  ],
+  "ExtraA83.lean": [
+    "VolOneA.Note83.false_three",
+    "VolOneA.Note83.general"
+  ],
+  "ExtraA89.lean": [
+    "VolOneA.elementary_symmetric"
+  ],
+  "ExtraA9.lean": [
+    "VolOneA.p110_counterexamples",
+    "VolOneA.nonneg1101",
+    "VolOneA.p1101_note",
+    "VolOneA.nonneg1103",
+    "VolOneA.p1103_note",
+    "VolOneA.nonneg1104",
+    "VolOneA.p1104_note",
+    "VolOneA.nonneg139",
+    "VolOneA.p139_note",
+    "VolOneA.nonneg145",
+    "VolOneA.p145_note",
+    "VolOneA.nonneg149",
+    "VolOneA.p149_note",
+    "VolOneA.nonneg155",
+    "VolOneA.p155_note"
+  ],
+  "ExtraA91.lean": [
+    "VolOneA.p144_note",
+    "VolOneA.p146_note"
+  ],
+  "ExtraA92.lean": [
+    "VolOneA.p1102_note",
+    "VolOneA.p127_note",
+    "VolOneA.p133_note",
+    "VolOneA.p122_2_note"
+  ],
+  "ExtraA93.lean": [
+    "VolOneA.p137_note"
+  ],
+  "ExtraA94.lean": [
+    "VolOneA.p128_note"
+  ],
+  "ExtraA95.lean": [
+    "VolOneA.p125_note",
+    "VolOneA.p125_nine"
+  ],
+  "ExtraA96.lean": [
+    "VolOneA.p119_note"
+  ],
+  "ExtraA97.lean": [
+    "VolOneA.Note118.tang",
+    "VolOneA.Note118.small",
+    "VolOneA.Note118.large",
+    "VolOneA.Note118.reduce",
+    "VolOneA.Note118.attain"
+  ],
+  "ExtraA98.lean": [
+    "VolOneA.Note159.core",
+    "VolOneA.Note159.pair",
+    "VolOneA.Note159.quart",
+    "VolOneA.Note159.order",
+    "VolOneA.p159_note"
+  ],
+  "ExtraA99.lean": [
+    "VolOneA.Note122.basic",
+    "VolOneA.Note122.s0",
+    "VolOneA.Note122.s1",
+    "VolOneA.Note122.s2",
+    "VolOneA.Note122.easy",
+    "VolOneA.Note122.neg",
+    "VolOneA.p122_1_note"
+  ],
+  "ExtraB12.lean": [
+    "ExtraB12.ex215_general",
+    "ExtraB12.ex15_step",
+    "ExtraB12.holder_eq"
+  ],
+  "ExtraExpansion.lean": [
+    "Expansion.rearrangement",
+    "Expansion.p194"
+  ],
+  "ExtraNewton.lean": [
+    "Means.root611",
+    "Means.newton",
+    "Means.maclaurin_pow",
+    "Means.maclaurin",
+    "Checks.p14",
+    "Checks.p101",
+    "Checks.p199"
+  ],
+  "ExtraPower.lean": [
+    "ExtraPower.q84",
+    "ExtraPower.optimal84",
+    "ExtraPower.root_unique"
+  ],
+  "ExtraTheory.lean": [
+    "Additional.second_derivative",
+    "Additional.rearrangement"
+  ],
+  "Last94.lean": [
+    "Last.nonneg94",
+    "Last.q94"
+  ],
+  "Last95.lean": [
+    "Last.nonneg95",
+    "Last.q95"
+  ],
+  "Last96.lean": [
+    "Last.q96"
+  ],
+  "Last97.lean": [
+    "Last.nonneg97",
+    "Last.q97"
+  ],
+  "Last98.lean": [
+    "Last.nonneg98",
+    "Last.q98"
+  ],
+  "PartA.lean": [
+    "VolOneA.ex311",
+    "VolOneA.ex312",
+    "VolOneA.ex313",
+    "VolOneA.ex314",
+    "VolOneA.ex315",
+    "VolOneA.ex316",
+    "VolOneA.ex321",
+    "VolOneA.ex322",
+    "VolOneA.ex325",
+    "VolOneA.ex323",
+    "VolOneA.ex324",
+    "VolOneA.ex328",
+    "VolOneA.ex327"
+  ],
+  "PartA2.lean": [
+    "VolOneA.cheby",
+    "VolOneA.ex329",
+    "VolOneA.ex326"
+  ],
+  "PartA4.lean": [
+    "VolOneA.ex411",
+    "VolOneA.ex412",
+    "VolOneA.ex413",
+    "VolOneA.ex416",
+    "VolOneA.ex414",
+    "VolOneA.ex415",
+    "VolOneA.ex417",
+    "VolOneA.ex418"
+  ],
+  "PartA42.lean": [
+    "VolOneA.ex421",
+    "VolOneA.ex422",
+    "VolOneA.ex423",
+    "VolOneA.ex423_eq",
+    "VolOneA.ex424",
+    "VolOneA.ex424_eq",
+    "VolOneA.ex425",
+    "VolOneA.ex425_eq",
+    "VolOneA.ex426",
+    "VolOneA.ex426_eq",
+    "VolOneA.ex427",
+    "VolOneA.ex428",
+    "VolOneA.ex429",
+    "VolOneA.ex429_eq"
+  ],
+  "PartA5.lean": [
+    "VolOneA.abel",
+    "VolOneA.ex511",
+    "VolOneA.ex512",
+    "VolOneA.ex513",
+    "VolOneA.ex514",
+    "VolOneA.ex515",
+    "VolOneA.ex516",
+    "VolOneA.ex517",
+    "VolOneA.ex521",
+    "VolOneA.ex526",
+    "VolOneA.ex527",
+    "VolOneA.ex522",
+    "VolOneA.ex523",
+    "VolOneA.ex524",
+    "VolOneA.ex525"
+  ],
+  "PartA64.lean": [
+    "VolOneA.nonneg64",
+    "VolOneA.q64",
+    "VolOneA.nonneg66",
+    "VolOneA.q66",
+    "VolOneA.nonneg68",
+    "VolOneA.q68",
+    "VolOneA.nonneg69",
+    "VolOneA.q69"
+  ],
+  "PartA65.lean": [
+    "VolOneA.nonneg65",
+    "VolOneA.q65",
+    "VolOneA.nonneg67",
+    "VolOneA.q67"
+  ],
+  "PartA70.lean": [
+    "VolOneA.q70"
+  ],
+  "PartA71.lean": [
+    "VolOneA.q71"
+  ],
+  "PartA72.lean": [
+    "VolOneA.q72"
+  ],
+  "PartA73.lean": [
+    "VolOneA.nonneg73",
+    "VolOneA.q73"
+  ],
+  "PartA74.lean": [
+    "VolOneA.q74",
+    "VolOneA.q74_eq"
+  ],
+  "PartA75.lean": [
+    "VolOneA.q75",
+    "VolOneA.q75_eq"
+  ],
+  "PartA76.lean": [
+    "VolOneA.q76"
+  ],
+  "PartA99.lean": [
+    "VolOneA.P99.witness",
+    "VolOneA.q99",
+    "VolOneA.general99"
+  ],
+  "PartB.lean": [
+    "PartB.ex601",
+    "PartB.ex611",
+    "PartB.ex612",
+    "PartB.ex613",
+    "PartB.ex614",
+    "PartB.ex725",
+    "PartB.ex615",
+    "PartB.ex622",
+    "PartB.ex623",
+    "PartB.ex623_cube",
+    "PartB.ex621_general",
+    "PartB.ex621",
+    "PartB.ex624",
+    "PartB.ex711",
+    "PartB.ex714",
+    "PartB.ex726",
+    "PartB.ex726_sharp",
+    "PartB.ex712_original_false",
+    "PartB.ex724_original_false",
+    "PartB.ex712_general",
+    "PartB.ex713",
+    "PartB.ex722",
+    "PartB.ex721",
+    "PartB.ex723",
+    "PartB.ex724",
+    "PartB.ex611_note",
+    "PartB.ex612_note",
+    "PartB.ex726_roots",
+    "PartB.ex723_original_false",
+    "PartB.ex725_original_false",
+    "PartB.ex614_original_false",
+    "PartB.ex611_wrong_root",
+    "PartB.ex611_unique"
+  ],
+  "PartB8.lean": [
+    "PartB8.ex721",
+    "PartB8.ex811",
+    "PartB8.ex821",
+    "PartB8.ex827",
+    "PartB8.ex828",
+    "PartB8.ex832",
+    "PartB8.ex813",
+    "PartB8.ex814",
+    "PartB8.ex824",
+    "PartB8.ex833",
+    "PartB8.ex834",
+    "PartB8.ex835",
+    "PartB8.ex838",
+    "PartB8.nonneg823",
+    "PartB8.ex823",
+    "PartB8.nonneg826",
+    "PartB8.ex826",
+    "PartB8.nonneg841",
+    "PartB8.ex841",
+    "PartB8.nonneg842",
+    "PartB8.ex842",
+    "PartB8.ex812",
+    "PartB8.ex815",
+    "PartB8.ex816",
+    "PartB8.ex822",
+    "PartB8.ex825",
+    "PartB8.ex843",
+    "PartB8.ex844",
+    "PartB8.ex846",
+    "PartB8.ex845",
+    "PartB8.ex847_general",
+    "PartB8.ex847",
+    "PartB8.ex831",
+    "PartB8.ex831_four",
+    "PartB8.ex831_large",
+    "PartB8.ex836",
+    "PartB8.ex837",
+    "PartB8.ex839",
+    "PartB8.schur11",
+    "PartB8.no_fixed_k",
+    "PartB8.sixth",
+    "PartB8.ex827_note"
+  ],
+  "PartC.lean": [
+    "PartC.q3",
+    "PartC.q3print",
+    "PartC.q12",
+    "PartC.q13",
+    "PartC.q24",
+    "PartC.q25",
+    "PartC.q28",
+    "PartC.q29",
+    "PartC.q6",
+    "PartC.q16",
+    "PartC.q26",
+    "PartC.q27",
+    "PartC.q31",
+    "PartC.q4",
+    "PartC.q8",
+    "PartC.q22",
+    "PartC.q7",
+    "PartC.q30",
+    "PartC.q37",
+    "PartC.q21",
+    "PartC.q33",
+    "PartC.q36",
+    "PartC.q41",
+    "PartC.q11",
+    "PartC.q17",
+    "PartC.q14",
+    "PartC.q15",
+    "PartC.q23",
+    "PartC.q18",
+    "PartC.q10",
+    "PartC.q9",
+    "PartC.q5",
+    "PartC.q20",
+    "PartC.q35",
+    "PartC.q39",
+    "PartC.q40",
+    "PartC.q32",
+    "PartC.q38",
+    "PartC.q34",
+    "PartC.q19attained",
+    "PartC.q19"
+  ],
+  "PartC2.lean": [
+    "PartC2.q1",
+    "PartC2.q45",
+    "PartC2.q56",
+    "PartC2.q59",
+    "PartC2.q52",
+    "PartC2.q48",
+    "PartC2.q53",
+    "PartC2.q58",
+    "PartC2.q63",
+    "PartC2.q2",
+    "PartC2.q51",
+    "PartC2.q42a",
+    "PartC2.q42b",
+    "PartC2.q46",
+    "PartC2.q47",
+    "PartC2.q43",
+    "PartC2.q62",
+    "PartC2.q49",
+    "PartC2.q54",
+    "PartC2.q60",
+    "PartC2.q44",
+    "PartC2.q50",
+    "PartC2.q61",
+    "PartC2.q55",
+    "PartC2.q57"
+  ],
+  "PartD.lean": [
+    "PartD.nonneg77",
+    "PartD.q77",
+    "PartD.nonneg771",
+    "PartD.q771",
+    "PartD.nonneg772",
+    "PartD.q772",
+    "PartD.nonneg773",
+    "PartD.q773",
+    "PartD.nonneg774",
+    "PartD.q774",
+    "PartD.nonneg91",
+    "PartD.q91",
+    "PartD.nonneg92",
+    "PartD.q92",
+    "PartD.nonneg79",
+    "PartD.q79",
+    "PartD.q81",
+    "PartD.q81_sharp",
+    "PartD.q84",
+    "PartD.q891",
+    "PartD.q892",
+    "PartD.q893",
+    "PartD.q893_sharp",
+    "PartD.ex721",
+    "PartD.q86",
+    "PartD.q87",
+    "PartD.q93",
+    "PartD.transfer90",
+    "PartD.q85_two",
+    "PartD.q85_counterexample",
+    "PartD.q85_three",
+    "PartD.nonneg78",
+    "PartD.q78",
+    "PartD.q82"
+  ],
+  "PartD80.lean": [
+    "PartD80.q80_lower",
+    "PartD80.q80_attained"
+  ],
+  "PartD83.lean": [
+    "PartD83.ex721",
+    "PartD83.q83"
+  ],
+  "PartD88.lean": [
+    "PartD88.q88"
+  ],
+  "PartD90.lean": [
+    "PartD90.q90_base",
+    "PartD90.transferK",
+    "PartD90.transfer90",
+    "PartD90.q90"
+  ],
+  "Power85.lean": [
+    "Power85.sharp",
+    "Power85.eqK",
+    "Power85.posK",
+    "Power85.positive",
+    "Power85.zero",
+    "Power85.negative",
+    "Power85.necessary",
+    "Power85.q85_3",
+    "Power85.p164_note"
+  ]
+}

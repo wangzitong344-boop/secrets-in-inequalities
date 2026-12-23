@@ -1,0 +1,67 @@
+PASS term 9
+PASS 1.2.1a
+PASS 1.2.1b
+PASS 1.2.4
+PASS 1.9 original
+PASS 1.13 original
+PASS 1.22 original
+PASS 2.2.5 counter to sign
+PASS 2.5.1 endpoint
+PASS 2.5 p87 0 108
+PASS 2.5 p87 1 108
+PASS 2.32 original
+PASS 3.1.4 original
+PASS 4.3.1 original
+PASS exercise 3.1 original p112
+PASS exercise 3.1 cubic correction
+PASS 4.3.1 n=4
+PASS 4.13 original
+PASS exercise 4.11 original
+PASS exercise 4.11 after Bernoulli
+PASS 1.3.9 bound
+PASS 5.1.3 weighted Cauchy
+PASS 5.1.1
+PASS 5.1.7 original
+PASS 5.1.10
+PASS 5.2.5
+PASS 5.2.7 correction
+PASS 5.2.7 original
+PASS exercise 1.20
+PASS 5.3.7
+PASS 5.3.9
+PASS 5.3.10
+PASS 5.3.11
+PASS 5.3.12
+PASS 5.4.4
+PASS 5.4.8 original
+PASS 5.4.9
+PASS 5.4.12
+PASS 7.7.8
+PASS 7.8.1
+PASS 7.8.2
+PASS 7.8.3
+PASS 7.8.4
+PASS 7.8.5
+PASS 7.8.6
+PASS 7.8.6 note
+PASS 7.8.7
+PASS 7.8.8
+PASS 7.8.9
+PASS 7.8.9 counter
+PASS 7.8.9 corrected bound, all five cones
+PASS 7.8.10
+PASS 7.8.11
+PASS 7.8.12
+PASS 7.9.5(3)
+PASS appendix
+PASS 2.5.11 cubic
+PASS 2.5.11 lower
+PASS 2.5.11 upper
+PASS 2.5.11 counterexample
+PASS 2.2.7 derivative 1
+PASS 2.2.7 second derivative 1
+PASS 2.2.7 derivative 2
+PASS 2.2.7 second derivative 2
+PASS exercise 4.13
+PASS exercise 4.14 sorted differences
+All checks passed.
